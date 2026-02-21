@@ -1,0 +1,24 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+test_program
+a.out
+
+# Debug symbols
+*.dSYM/
+*.su
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.d
+
+# Original French PDF report (replaced by REPORT.md)
+rapport_projet.pdf
